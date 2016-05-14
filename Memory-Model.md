@@ -8,7 +8,7 @@ There is only one process.
 
 The host has also only one process and so only one 64-bit virtual space.
 
-A _virtual space_ is a virtual region allocated in the 64-bit host virtual space to emulate the guest virtual space. Since guest processors have their own hardware register for virtual memory table, they may have subtly different virtual spaces.
+A _virtual space_ is a virtual region allocated in the 64-bit host virtual space to emulate the guest virtual space. Since guest processors have their own hardware register for virtual memory table, they may have subtly different virtual spaces while sharing a lot of pages through common segments.
 
 # But some questions remain
 
