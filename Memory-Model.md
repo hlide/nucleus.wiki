@@ -16,12 +16,12 @@ There is only one process.
     
 # Solution
 
-First case: all processors have their own virtual space because they all have at least a specific segment. 8 x 32-bit virtual spaces allocated in a 64-bit host virtual space and a big mapping object containing all the segments for all processors. Access to guest memory is done through a dedicated host register with a different base address for each processor.
+**First case**: all processors have their own virtual space because they all have at least a specific segment. 8 x 32-bit virtual spaces allocated in a 64-bit host virtual space and a big mapping object containing all the segments for all processors. Access to guest memory is done through a dedicated host register with a different base address for each processor.
 
-Second case: Both PPU threads can share the same virtual space: 7 x 32-bit virtual spaces allocated in a 64-bit host virtual space and a big mapping object containing all the segment for all processors. Access to guest memory is done through a dedicated host register with the same base address for each PPU threads and a different base address for each SPU.
+**Second case**: Both PPU threads can share the same virtual space: 7 x 32-bit virtual spaces allocated in a 64-bit host virtual space and a big mapping object containing all the segment for all processors. Access to guest memory is done through a dedicated host register with the same base address for each PPU threads and a different base address for each SPU.
 
-Third case: Both PPU threads can share the same virtual space and all SPUs can share another same virtual space: 2 x 32-bit virtual spaces allocated in a 64-bit host virtual space and a big mapping object containing all the segment for all processors. Access to guest memory is done through a dedicated host register with the same base address for each PPU threads and another same base address for each SPU.
+**Third case**: Both PPU threads can share the same virtual space and all SPUs can share another same virtual space: 2 x 32-bit virtual spaces allocated in a 64-bit host virtual space and a big mapping object containing all the segment for all processors. Access to guest memory is done through a dedicated host register with the same base address for each PPU threads and another same base address for each SPU.
 
-Fourth case: Both PPU threads and all SPUs can share the same virtual space: 1 x 32-bit virtual spaces allocated in a 64-bit host virtual space and a big mapping object containing all the segment for all processors. Access to guest memory is done through a dedicated host register with the same base address for each processor.
+**Fourth case**: Both PPU threads and all SPUs can share the same virtual space: 1 x 32-bit virtual spaces allocated in a 64-bit host virtual space and a big mapping object containing all the segment for all processors. Access to guest memory is done through a dedicated host register with the same base address for each processor.
 
 
