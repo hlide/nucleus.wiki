@@ -66,4 +66,4 @@ A _virtual space_ is a virtual region allocated in the 64-bit host virtual space
   0x0000_0000  +-------------------------------+
 </pre>http://pastie.org/private/bfqqa2cpadolns9bm0eqa
 
-Segments _Raw SPU Mapping Area_ and _SPU Thread Mapping Area_ appear to contain the data for all SPU threads so it looks like the fourth case can be safely considered as a safe solution. 
+Segments _Raw SPU Mapping Area_ and _SPU Thread Mapping Area_ appear to contain the data for all SPU threads so it looks like the fourth case can be considered as a safe solution. 
