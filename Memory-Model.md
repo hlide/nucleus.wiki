@@ -6,6 +6,10 @@ User memory model is a flat 32-bit addressing space.
 
 There is only one process.
 
+The host has also only one process and so only one 64-bit virtual space.
+
+A _virtual space_ is a virtual region allocated in the 64-bit host virtual space to emulate the guest virtual space. Since guest processors have their own hardware register for virtual memory table, they may have subtly different virtual spaces.
+
 # But some questions remain
 
 1. Does PPE hardware threads really share the same virtual space? if so, they could share the same allocated 32-bit wide virtual memory. If not, we need to allocate two virtual spaces and try to share the pages from a common mapping object.
